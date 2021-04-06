@@ -1,3 +1,2 @@
 cdqa
 pytelegrambotapi
-torch 1.8.1
