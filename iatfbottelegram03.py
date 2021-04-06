@@ -1,4 +1,3 @@
-!pip install torch==1.2.0 -f https://download.pytorch.org/whl/cu100/torch_stable.html
 import telebot
 import time
 import os
