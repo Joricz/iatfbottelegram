@@ -1,2 +1,3 @@
 cdqa
 pytelegrambotapi
+torch==1.5.0
